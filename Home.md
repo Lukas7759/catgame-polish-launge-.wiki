@@ -31,6 +31,6 @@ Gra czeka na liczne **aktualizacje** i **poprawki**, które usprawnią rozgrywk�
 
 **Wersja:** 0.0.5  
 Gra ciągle się rozwija i czeka na kolejne zmiany, które mają na celu poprawienie jej jakości i wprowadzenie nowych wyzwań! 🌟
-© xawery08  wykonawca grafiki i szaty graficznej
-© asa55558  pomysłodawca
-© Lukas7759 wykonawca
+- © xawery08  wykonawca grafiki i szaty graficznej
+- © asa55558  pomysłodawca
+- © Lukas7759 wykonawca
