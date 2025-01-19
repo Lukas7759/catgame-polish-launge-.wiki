@@ -2,9 +2,11 @@
 
 - This update fixed mobile interface update 
 - Add English langue 
-- In next update
+- In next update's
   - Ad sound's to game 
   - Change load screen
+  - Possibility of starting on website
+     mobile and PC
 
 ---
 
@@ -13,3 +15,5 @@
 - W następnej aktualizacji
   - Dodanie dźwięków do gry 
   - Zmiana wyglądu ekranu ładowania 
+  - Możliwość uruchomienia gry w przeglądarce
+    na telefonie i pc
