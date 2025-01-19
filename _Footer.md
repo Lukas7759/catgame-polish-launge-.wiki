@@ -1,0 +1,1 @@
+© 2025 (Lukas7759, asa55558, xawery08) Wszelakie prawa zastrzeżone -- all right reverse
