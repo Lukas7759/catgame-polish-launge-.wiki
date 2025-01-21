@@ -26,10 +26,10 @@ The game is waiting for numerous **updates** and **patches** that will improve t
 5. Win more rounds than the cat.
 
 ## 🔧 Planned Features:
-- More levels and difficulties
+- More levels and difficulties (add)
 - New types of obstacles and bonuses
-- Music for the game
-- Sounds associated with buttons
+- Music for the game (Add)
+- Sounds associated with buttons (add)
 
 and other game elements
 
@@ -71,11 +71,11 @@ Gra czeka na liczne **aktualizacje** i **poprawki**, które usprawnią rozgrywk�
 5. Wygraj więcej rund niż kot.
 
 ## 🔧 Planowane Funkcje:
-- Więcej poziomów i trudności
+- Więcej poziomów i trudności       (dodano)
 - Nowe typy przeszkód i bonusów
-- Muzyka do gry 
+- Muzyka do gry                     (dodano)
 - Dźwięki powiązane z przyciskami 
-  i innymi elementami gry 
+  i innymi elementami gry           (Dodano)
 ---
 
 **Wersja:** 0.0.5  
