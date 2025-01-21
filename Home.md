@@ -1,3 +1,8 @@
+[Game in English ](xawery08.fwh.is)
+
+
+[Gra w języku Polskim](xawery08.ct.ws)
+
 # Cat Trap Game
 
 **Description**
