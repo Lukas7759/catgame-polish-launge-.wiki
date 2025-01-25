@@ -12,7 +12,7 @@ Attention! The music in this game is protected by copyright. You may not use it 
 - Zajrzyj na zakładkę screen's
 ---
 
-### **Cat Trap Game version b1.3.4**
+### **Cat Trap Game version b1.3.4 update in 25.01.2025**
 
 #### **Description:**
 Cat Trap Game is an addictive puzzle game where your task is to immobilize the cat on the board. With new updates, the game has gained many new features that make it even more attractive and fun to play!
@@ -46,7 +46,7 @@ Cat Trap Game is an addictive puzzle game where your task is to immobilize the c
 
 
 ---
-###  **Cat Trap Game version b1.3.4**
+###  **Cat Trap Game version b1.3.4 zaktualizowano 25.01.2025**
 
 #### **Opis:**
 Cat Trap Game to wciągająca gra logiczna, w której Twoim zadaniem jest unieruchomienie kota na planszy. Dzięki nowym aktualizacjom, gra zyskała wiele nowych funkcji, które jeszcze bardziej zwiększają jej atrakcyjność i rozgrywkę!
