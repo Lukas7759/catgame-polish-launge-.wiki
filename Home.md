@@ -1,6 +1,9 @@
 
 
 [Polish & Eanglish compilation](http://xawery08.ct.ws)
+Look in **Upadte's** bookmark
+Sprawdź zakładkę **Update's**
+
 
 # Cat Trap Game
 
