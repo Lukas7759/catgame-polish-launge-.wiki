@@ -42,7 +42,7 @@ and other game elements
 **Version:** 0.0.5
 
 The game is constantly developing and is waiting for further changes that aim to improve its quality and introduce new challenges! 🌟
-- © xawery08 graphic designer and graphic designer and music designer
+- © xawery08  graphic designer and music designer
 - © asa55558 creator
 - © Lukas7759 creator
 
