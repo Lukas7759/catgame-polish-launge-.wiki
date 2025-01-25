@@ -8,6 +8,10 @@ Attention! The music in this game is protected by copyright. You may not use it 
 
 ===
 
+- Look in screen's bookmark 
+- Zajrzyj na zakładkę screen's
+---
+
 ### **Cat Trap Game version b1.3.4**
 
 #### **Description:**
